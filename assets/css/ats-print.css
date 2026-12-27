@@ -1,0 +1,433 @@
+/* =========================================================
+   الوضع القياسي (ATS / بدون تصميم) للعرض والطباعة
+========================================================= */
+body.plain-ats-mode {
+  background: #FFFFFF;
+  color: #000000;
+  padding: 16px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+body.plain-ats-mode .cv-container {
+  max-width: 790px;
+  gap: 6px;
+}
+
+body.plain-ats-mode .card,
+body.plain-ats-mode .sub-box,
+body.plain-ats-mode .skill-group,
+body.plain-ats-mode .edu-box,
+body.plain-ats-mode .lang-bar,
+body.plain-ats-mode .exp-p1-item,
+body.plain-ats-mode .cert-p1-card {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 2px 0 !important;
+}
+
+body.plain-ats-mode .header-card {
+  border-top: none !important;
+  border-bottom: 2px solid #000000 !important;
+  padding-bottom: 8px !important;
+}
+
+body.plain-ats-mode .header-top {
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+body.plain-ats-mode h1 {
+  font-size: 21px;
+}
+
+body.plain-ats-mode .job-title {
+  font-size: 13.5px;
+}
+
+body.plain-ats-mode .cv-container a,
+body.plain-ats-mode h1,
+body.plain-ats-mode .job-title,
+body.plain-ats-mode .section-title,
+body.plain-ats-mode .sub-box h3,
+body.plain-ats-mode .skill-group h3,
+body.plain-ats-mode .role-title,
+body.plain-ats-mode .exp-p1-title,
+body.plain-ats-mode .cert-p1-title,
+body.plain-ats-mode .edu-cat,
+body.plain-ats-mode .edu-title,
+body.plain-ats-mode .lang-item strong,
+body.plain-ats-mode .links-p1-name {
+  color: #000000 !important;
+}
+
+body.plain-ats-mode .section-title {
+  border-bottom: 1.5px solid #000000 !important;
+  padding-bottom: 2px;
+  margin-top: 3px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+body.plain-ats-mode .icon,
+body.plain-ats-mode .links-p1-icon-box,
+body.plain-ats-mode .links-p1-handle,
+body.plain-ats-mode .exp-p1-dot,
+body.plain-ats-mode .exp-link-chip,
+body.plain-ats-mode .cert-p1-badge-icon {
+  display: none !important;
+}
+
+body.plain-ats-mode .grid-3,
+body.plain-ats-mode .cert-p1-grid {
+  grid-template-columns: 1fr !important;
+  gap: 4px !important;
+  margin-bottom: 2px;
+}
+
+body.plain-ats-mode .skills-grid,
+body.plain-ats-mode .edu-grid {
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 8px 20px !important;
+  margin-bottom: 4px;
+}
+
+body.plain-ats-mode .sub-box h3 {
+  display: inline;
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+body.plain-ats-mode .sub-box h3::before {
+  content: "• ";
+}
+
+body.plain-ats-mode .sub-box h3::after {
+  content: ": ";
+}
+
+body.plain-ats-mode .sub-box p {
+  display: inline;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #000000;
+}
+
+body.plain-ats-mode .skill-group h3 {
+  font-size: 13px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid #D0D0D0;
+  padding-bottom: 2px;
+}
+
+body.plain-ats-mode .meta-row {
+  border-bottom: none;
+  margin-bottom: 6px;
+  padding-bottom: 0;
+  gap: 4px 10px;
+  color: #000000;
+  font-size: 12.5px;
+}
+
+body.plain-ats-mode .meta-item:not(:last-child)::after {
+  content: "|";
+  color: #777777;
+  margin-right: 10px;
+}
+
+body.plain-ats-mode .links-block {
+  border-top: 1px solid #D0D0D0;
+  padding-top: 5px;
+  margin-top: 4px;
+}
+
+body.plain-ats-mode .links-p1-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 3px 12px;
+}
+
+body.plain-ats-mode .links-p1-card {
+  display: inline-block;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  transform: none !important;
+  font-size: 11px;
+  line-height: 1.45;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+body.plain-ats-mode .links-p1-text {
+  display: inline;
+}
+
+body.plain-ats-mode .links-p1-name {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+body.plain-ats-mode .plain-url-text {
+  display: inline;
+  font-weight: 400;
+  direction: ltr;
+  unicode-bidi: embed;
+  color: #000000;
+}
+
+body.plain-ats-mode .role-header {
+  margin-bottom: 6px;
+}
+
+body.plain-ats-mode .role-title {
+  font-size: 13.5px;
+}
+
+body.plain-ats-mode .exp-p1-timeline {
+  padding-right: 0;
+  gap: 8px;
+}
+
+body.plain-ats-mode .exp-p1-timeline::before,
+body.plain-ats-mode .exp-p1-timeline::after {
+  display: none;
+}
+
+body.plain-ats-mode .exp-p1-head {
+  margin-bottom: 2px;
+  gap: 6px;
+}
+
+body.plain-ats-mode .exp-p1-title {
+  font-size: 13px;
+}
+
+body.plain-ats-mode .cert-p1-card {
+  gap: 1px;
+}
+
+body.plain-ats-mode .cert-p1-head {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+body.plain-ats-mode .cert-p1-title {
+  font-size: 12.5px;
+}
+
+body.plain-ats-mode .cert-p1-courses {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #000000 !important;
+  unicode-bidi: plaintext;
+  text-align: right;
+}
+
+body.plain-ats-mode .bullet-list {
+  gap: 2px;
+  margin-top: 2px;
+}
+
+body.plain-ats-mode .bullet-list li {
+  font-size: 12.5px;
+  line-height: 1.48;
+  padding-right: 12px;
+  color: #000000;
+}
+
+body.plain-ats-mode .bullet-list li::before {
+  color: #000000;
+}
+
+body.plain-ats-mode .role-date,
+body.plain-ats-mode .project-badge,
+body.plain-ats-mode .tag,
+body.plain-ats-mode .cert-p1-year,
+body.plain-ats-mode .edu-year {
+  background: transparent !important;
+  border: none !important;
+  color: #000000 !important;
+  padding: 0 !important;
+  font-weight: 600;
+}
+
+body.plain-ats-mode .role-date {
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+body.plain-ats-mode .project-badge {
+  font-size: 11.5px;
+  color: #333333 !important;
+}
+
+body.plain-ats-mode .project-badge::before {
+  content: "(";
+}
+
+body.plain-ats-mode .project-badge::after {
+  content: ")";
+}
+
+body.plain-ats-mode .cert-p1-year,
+body.plain-ats-mode .edu-year {
+  font-size: 12px;
+  color: #333333 !important;
+}
+
+body.plain-ats-mode .tags-wrap {
+  direction: rtl;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 2px 8px;
+  margin-top: 4px;
+}
+
+body.plain-ats-mode .exp-p1-item .tags-wrap::before {
+  content: "التقنيات:";
+  font-size: 12px;
+  font-weight: 700;
+  color: #000000;
+  margin-left: 2px;
+}
+
+body.plain-ats-mode .tag {
+  font-size: 12px;
+  font-weight: 500;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+body.plain-ats-mode .tag:not(:last-child) {
+  border-left: 1px solid #888888 !important;
+  padding-left: 8px !important;
+}
+
+body.plain-ats-mode .edu-sub,
+body.plain-ats-mode .lang-bar {
+  color: #000000 !important;
+}
+
+body.plain-ats-mode .edu-box-top {
+  margin-bottom: 2px;
+}
+
+body.plain-ats-mode .edu-cat {
+  font-size: 12.5px;
+}
+
+body.plain-ats-mode .edu-title {
+  font-size: 12.5px;
+  margin-bottom: 1px;
+}
+
+body.plain-ats-mode .edu-sub {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+body.plain-ats-mode .lang-bar {
+  gap: 6px 14px;
+  font-size: 12.5px;
+  margin-top: 2px;
+}
+
+body.plain-ats-mode .lang-sep {
+  color: #555555 !important;
+}
+
+body.plain-ats-mode .section-more-note {
+  border-top: none !important;
+  padding-top: 2px;
+  margin-top: 4px;
+  color: #000000 !important;
+  font-size: 12px;
+}
+
+body.plain-ats-mode .section-more-link {
+  display: inline;
+  color: #000000 !important;
+}
+
+@media (max-width: 600px) {
+  body.plain-ats-mode .skills-grid,
+  body.plain-ats-mode .edu-grid {
+    grid-template-columns: 1fr !important;
+  }
+  body.plain-ats-mode .meta-item:not(:last-child)::after {
+    display: none;
+  }
+}
+
+/* =========================================================
+   إعدادات الطباعة لـ PDF
+========================================================= */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm 13mm;
+  }
+
+  .no-print,
+  .scroll-progress {
+    display: none !important;
+  }
+
+  .header-card .header-top,
+  .header-card .meta-row,
+  .links-p1-card,
+  .section-title .icon,
+  .section-title-label,
+  .motion-fade-up,
+  .sub-box,
+  .cert-p1-card,
+  .edu-box,
+  .skill-group,
+  .exp-p1-item,
+  .exp-p1-dot,
+  .tag {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .section-title::after,
+  .exp-p1-timeline::after {
+    transform: scale(1) !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    padding: 0 !important;
+  }
+
+  body.plain-ats-mode .cv-container {
+    max-width: 100%;
+  }
+
+  body.plain-ats-mode .skills-grid,
+  body.plain-ats-mode .edu-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .section-title, .role-header {
+    break-after: avoid;
+  }
+
+  .header-card, .sub-box, .skill-group, .exp-p1-item, .cert-p1-card, .edu-box, .lang-bar {
+    break-inside: avoid;
+  }
+
+  body:not(.plain-ats-mode) .card {
+    box-shadow: none !important;
+    border: 1px solid #D8CBB8;
+  }
+}

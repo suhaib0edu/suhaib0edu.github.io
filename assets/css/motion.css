@@ -1,0 +1,251 @@
+/* =========================================================
+   شريط تقدم القراءة أعلى الصفحة
+========================================================= */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+  transform-origin: right center;
+  transform: scaleX(0);
+  z-index: 999;
+  pointer-events: none;
+  transition: transform 0.08s linear;
+}
+
+/* =========================================================
+   Semantic Motion Choreography (تعمل فقط عند تفعيل anim-ready
+   وفي غير وضع ATS أو تقليل الحركة)
+========================================================= */
+
+/* 1. الترويسة (Hero Entrance) */
+html.anim-ready body:not(.plain-ats-mode) .header-card .header-top,
+html.anim-ready body:not(.plain-ats-mode) .header-card .meta-row {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .header-card.is-inview .header-top,
+html.anim-ready body:not(.plain-ats-mode) .header-card.is-inview .meta-row {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .header-card.is-inview .meta-row {
+  transition-delay: 90ms;
+}
+
+/* بطاقات الروابط المهنية: Sequential Unfold / Cascade */
+html.anim-ready body:not(.plain-ats-mode) .links-p1-card {
+  opacity: 0;
+  transform: translateY(12px) scale(0.95);
+  transition: opacity 0.48s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.48s cubic-bezier(0.34, 1.4, 0.64, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease;
+  transition-delay: var(--motion-delay, 0ms);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .links-p1-card.is-inview {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* 2. عناوين الأقسام: Mask/Clip Wipe + Line Draw (scaleX) */
+html.anim-ready body:not(.plain-ats-mode) .section-title {
+  border-bottom-color: transparent;
+}
+
+html.anim-ready body:not(.plain-ats-mode) .section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, var(--bg-soft) 0%, var(--accent) 45%, var(--accent-dark) 100%);
+  transform-origin: right center;
+  transform: scaleX(0);
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .section-title.is-inview::after {
+  transform: scaleX(1);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .section-title .icon,
+html.anim-ready body:not(.plain-ats-mode) .section-title-label {
+  opacity: 0;
+  transform: translateX(12px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .section-title.is-inview .icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .section-title.is-inview .section-title-label {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 60ms;
+}
+
+/* 3. النصوص والفقرات العامة ورأس الخبرة */
+html.anim-ready body:not(.plain-ats-mode) .motion-fade-up {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.62s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.62s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--motion-delay, 0ms);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .motion-fade-up.is-inview {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 4. البطاقات الشبكية (الركائز، المعايير، الشهادات، التعليم، المهارات):
+      Elevation Scale-Up + Spatial Stagger */
+html.anim-ready body:not(.plain-ats-mode) .sub-box,
+html.anim-ready body:not(.plain-ats-mode) .cert-p1-card,
+html.anim-ready body:not(.plain-ats-mode) .edu-box,
+html.anim-ready body:not(.plain-ats-mode) .skill-group {
+  opacity: 0;
+  transform: translateY(18px) scale(0.95);
+  transition: opacity 0.62s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.62s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
+  transition-delay: var(--motion-delay, 0ms);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .sub-box.is-inview,
+html.anim-ready body:not(.plain-ats-mode) .cert-p1-card.is-inview,
+html.anim-ready body:not(.plain-ats-mode) .edu-box.is-inview,
+html.anim-ready body:not(.plain-ats-mode) .skill-group.is-inview {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* 5. مشاريع الخط الزمني: Directional Slide-In من جهة المحور (اليمين) */
+html.anim-ready body:not(.plain-ats-mode) .exp-p1-item {
+  opacity: 0;
+  transform: translateX(28px);
+  transition: opacity 0.68s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.68s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
+}
+
+@media (max-width: 720px) {
+  html.anim-ready body:not(.plain-ats-mode) .exp-p1-item {
+    transform: translateX(16px);
+  }
+}
+
+html.anim-ready body:not(.plain-ats-mode) .exp-p1-item.is-inview {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* أرقام الخط الزمني: Spring Overshoot / Elastic Pop */
+html.anim-ready body:not(.plain-ats-mode) .exp-p1-dot {
+  opacity: 0;
+  transform: scale(0.3);
+  transition: opacity 0.4s ease,
+              transform 0.58s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-delay: 80ms;
+}
+
+html.anim-ready body:not(.plain-ats-mode) .exp-p1-item.is-inview .exp-p1-dot {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* 6. شارات التقنيات والمهارات (.tag): Rapid Ripple Cascade */
+html.anim-ready body:not(.plain-ats-mode) .tag {
+  opacity: 0;
+  transform: scale(0.84) translateY(6px);
+  transition: opacity 0.36s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.42s cubic-bezier(0.34, 1.45, 0.64, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease;
+  transition-delay: var(--tag-delay, 0ms);
+}
+
+html.anim-ready body:not(.plain-ats-mode) .is-inview .tag {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* إعادة transition-delay للصفر بعد انتهاء الدخول حتى يظل hover فورياً */
+html.anim-ready body:not(.plain-ats-mode) .anim-done,
+html.anim-ready body:not(.plain-ats-mode) .anim-done .tag {
+  transition-delay: 0ms !important;
+}
+
+/* =========================================================
+   إلغاء التحريكات في الوضع القياسي (ATS) وتقليل الحركة
+========================================================= */
+body.plain-ats-mode .scroll-progress {
+  display: none !important;
+}
+
+body.plain-ats-mode .header-card .header-top,
+body.plain-ats-mode .header-card .meta-row,
+body.plain-ats-mode .links-p1-card,
+body.plain-ats-mode .section-title .icon,
+body.plain-ats-mode .section-title-label,
+body.plain-ats-mode .motion-fade-up,
+body.plain-ats-mode .sub-box,
+body.plain-ats-mode .cert-p1-card,
+body.plain-ats-mode .edu-box,
+body.plain-ats-mode .skill-group,
+body.plain-ats-mode .exp-p1-item,
+body.plain-ats-mode .exp-p1-dot,
+body.plain-ats-mode .tag {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+body.plain-ats-mode .section-title::after {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress {
+    display: none !important;
+  }
+  .exp-p1-timeline::after {
+    transform: scaleY(1) !important;
+  }
+  .header-card .header-top,
+  .header-card .meta-row,
+  .links-p1-card,
+  .section-title .icon,
+  .section-title-label,
+  .motion-fade-up,
+  .sub-box,
+  .cert-p1-card,
+  .edu-box,
+  .skill-group,
+  .exp-p1-item,
+  .exp-p1-dot,
+  .tag,
+  .card {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .section-title::after {
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
+}

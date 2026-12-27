@@ -4,960 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>صهيب الطيب الفاضل عيسى — مطور نظم برمجية وحلول تقنية معلومات</title>
-  <meta name="description" content="السيرة الذاتية للمهندس صهيب الطيب الفاضل عيسى — مطور نظم برمجية وحلول تقنية معلومات: أنظمة نقاط البيع (Offline-First)، تطبيقات الجوال والويب، البنية السحابية، والأتمتة بالذكاء الاصطناعي." />
+  <meta name="description" content="بناء أنظمة أعمال مرنة (Offline-First)، تطبيقات جوال وويب، وبنية سحابية وأتمتة بالذكاء الاصطناعي. متاح للعرض والتحميل بصيغة PDF وATS." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ar_SA" />
   <meta property="og:url" content="https://suhaib0edu.github.io/" />
-  <meta property="og:title" content="صهيب الطيب الفاضل عيسى — مطور نظم برمجية وحلول تقنية معلومات" />
-  <meta property="og:description" content="مطور نظم برمجية وحلول تقنية معلومات: أنظمة نقاط البيع (Offline-First)، تطبيقات الجوال والويب، البنية السحابية، والأتمتة بالذكاء الاصطناعي." />
+  <meta property="og:title" content="صهيب الطيب | السيرة الذاتية — مطور نظم وحلول تقنية معلومات" />
+  <meta property="og:description" content="بناء أنظمة أعمال مرنة (Offline-First)، تطبيقات جوال وويب، وبنية سحابية وأتمتة بالذكاء الاصطناعي. متاح للعرض والتحميل بصيغة PDF وATS." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="صهيب الطيب الفاضل عيسى — مطور نظم برمجية وحلول تقنية معلومات" />
-  <meta name="twitter:description" content="مطور نظم برمجية وحلول تقنية معلومات: أنظمة نقاط البيع (Offline-First)، تطبيقات الجوال والويب، البنية السحابية، والأتمتة بالذكاء الاصطناعي." />
+  <meta name="twitter:title" content="صهيب الطيب | السيرة الذاتية — مطور نظم وحلول تقنية معلومات" />
+  <meta name="twitter:description" content="بناء أنظمة أعمال مرنة (Offline-First)، تطبيقات جوال وويب، وبنية سحابية وأتمتة بالذكاء الاصطناعي. متاح للعرض والتحميل بصيغة PDF وATS." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A2C18'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui, sans-serif' font-size='28' font-weight='700' fill='%23FFFDF9'%3ESE%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <style>
-    :root {
-      --bg-page: #F6F1EA;
-      --bg-card: #FFFDF9;
-      --bg-soft: #EFE7DA;
-      --border-warm: #E2D5C3;
-      --text-primary: #2B1D14;
-      --text-secondary: #5A4638;
-      --text-muted: #7C6656;
-      --accent: #8B5A32;
-      --accent-dark: #4A2C18;
-      --shadow: 0 4px 20px rgba(43, 29, 20, 0.05);
-      --radius: 12px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-secondary);
-      line-height: 1.75;
-      font-size: 14.5px;
-      padding: 24px 16px 48px;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* شريط التحكم التفاعلي (يختفي عند الطباعة) */
-    .toolbar {
-      max-width: 880px;
-      margin: 0 auto 18px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      box-shadow: var(--shadow);
-    }
-
-    .toolbar-label {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-primary);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .toolbar-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn {
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border-warm);
-      background: var(--bg-soft);
-      color: var(--text-primary);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .btn:hover {
-      background: #E5D7C3;
-    }
-
-    .btn-primary {
-      background: var(--accent-dark);
-      color: #FFFDF9;
-      border-color: var(--accent-dark);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .btn-outline {
-      background: transparent;
-      border-color: var(--accent);
-      color: var(--accent-dark);
-    }
-
-    /* حاوية السيرة الذاتية */
-    .cv-container {
-      max-width: 880px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      box-shadow: var(--shadow);
-    }
-
-    /* الترويسة */
-    .header-card {
-      border-top: 5px solid var(--accent-dark);
-    }
-
-    .header-top {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.3;
-    }
-
-    .job-title {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 20px;
-      font-size: 13.5px;
-      color: var(--text-secondary);
-      margin-bottom: 14px;
-    }
-
-    .meta-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .meta-item:hover {
-      color: var(--accent-dark);
-    }
-
-    .links-block {
-      border-top: 1px solid var(--border-warm);
-      padding-top: 12px;
-    }
-
-    .links-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      direction: ltr;
-    }
-
-    .link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 8px;
-      background: var(--bg-soft);
-      border: 1px solid var(--border-warm);
-      color: var(--text-primary);
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 500;
-      transition: all 0.2s ease;
-    }
-
-    .link-btn:hover {
-      background: var(--accent-dark);
-      color: #FFFDF9;
-      border-color: var(--accent-dark);
-    }
-
-    .plain-url-text {
-      display: none;
-    }
-
-    /* عناوين الأقسام */
-    .section-title {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--text-primary);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1.5px solid var(--bg-soft);
-    }
-
-    .icon {
-      width: 17px;
-      height: 17px;
-      flex-shrink: 0;
-      stroke: var(--accent);
-      fill: none;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .link-btn:hover .icon {
-      stroke: #FFFDF9;
-    }
-
-    /* شبكة الركائز والمعايير */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-
-    .sub-box {
-      background: var(--bg-page);
-      border: 1px solid var(--border-warm);
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-    .sub-box h3 {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--accent-dark);
-      margin-bottom: 6px;
-    }
-
-    .sub-box p {
-      font-size: 13px;
-      color: var(--text-secondary);
-      line-height: 1.65;
-    }
-
-    /* المشاريع والخبرة */
-    .role-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .role-title {
-      font-size: 15.5px;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .role-date {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--bg-soft);
-      padding: 2px 10px;
-      border-radius: 20px;
-    }
-
-    .project-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .project-item {
-      border-right: 3px solid var(--accent);
-      padding-right: 14px;
-    }
-
-    .project-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      margin-bottom: 4px;
-    }
-
-    .project-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--text-primary);
-      text-decoration: none;
-    }
-
-    .project-title:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    .project-badge {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--accent-dark);
-      background: var(--bg-soft);
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .bullet-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      margin-top: 4px;
-    }
-
-    .bullet-list li {
-      position: relative;
-      padding-right: 14px;
-      font-size: 13.5px;
-    }
-
-    .bullet-list li::before {
-      content: "•";
-      position: absolute;
-      right: 0;
-      color: var(--accent);
-      font-weight: bold;
-    }
-
-    .tags-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 8px;
-    }
-
-    .tag {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 2px 9px;
-      border-radius: 6px;
-      background: var(--bg-soft);
-      color: var(--text-primary);
-      border: 1px solid var(--border-warm);
-      direction: ltr;
-    }
-
-    /* المهارات والشهادات */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-
-    .skill-group {
-      background: var(--bg-page);
-      border: 1px solid var(--border-warm);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-
-    .skill-group h3 {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--accent-dark);
-      margin-bottom: 8px;
-    }
-
-    /* الشهادات المعتمدة (تصميم متناغم مع المشاريع) */
-    .cert-accent-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .cert-accent-item {
-      border-right: 3px solid var(--accent);
-      padding-right: 14px;
-    }
-
-    .cert-accent-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 6px;
-    }
-
-    .cert-accent-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .cert-accent-meta {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--bg-soft);
-      padding: 2px 10px;
-      border-radius: 20px;
-    }
-
-    .cert-accent-sub {
-      font-size: 13.5px;
-      color: var(--text-secondary);
-      margin-top: 2px;
-    }
-
-    /* التعليم واللغات (البطاقات الشبكية المنظمة) */
-    .edu-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .edu-box {
-      background: var(--bg-page);
-      border: 1px solid var(--border-warm);
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-    .edu-box-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .edu-cat {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--accent-dark);
-    }
-
-    .edu-year {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      padding: 1px 8px;
-      border-radius: 12px;
-    }
-
-    .edu-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 4px;
-    }
-
-    .edu-sub {
-      font-size: 13px;
-      color: var(--text-secondary);
-    }
-
-    .lang-bar {
-      background: var(--bg-soft);
-      border: 1px solid var(--border-warm);
-      border-radius: 10px;
-      padding: 10px 14px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      align-items: center;
-      font-size: 13.5px;
-    }
-
-    .lang-item strong {
-      color: var(--text-primary);
-    }
-
-    .lang-sep {
-      color: var(--border-warm);
-    }
-
-    .section-more-note {
-      margin-top: 14px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border-warm);
-      font-size: 13px;
-      color: var(--text-secondary);
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .section-more-link {
-      color: var(--accent-dark);
-      font-weight: 600;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .section-more-link:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    /* التجاوب مع الجوال */
-    @media (max-width: 720px) {
-      body {
-        padding: 12px 10px 32px;
-      }
-      .card {
-        padding: 16px;
-      }
-      .grid-3, .skills-grid, .edu-grid {
-        grid-template-columns: 1fr;
-      }
-      .lang-sep {
-        display: none;
-      }
-      h1 {
-        font-size: 22px;
-      }
-      .toolbar {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .toolbar-actions .btn {
-        flex: 1;
-        justify-content: center;
-      }
-    }
-
-    /* =========================================================
-       الوضع القياسي (ATS / بدون تصميم) للعرض والطباعة
-    ========================================================= */
-    body.plain-ats-mode {
-      background: #FFFFFF;
-      color: #000000;
-      padding: 16px;
-      font-size: 12.5px;
-      line-height: 1.5;
-    }
-
-    body.plain-ats-mode .cv-container {
-      max-width: 790px;
-      gap: 6px;
-    }
-
-    body.plain-ats-mode .card,
-    body.plain-ats-mode .sub-box,
-    body.plain-ats-mode .skill-group,
-    body.plain-ats-mode .edu-box,
-    body.plain-ats-mode .lang-bar {
-      background: transparent !important;
-      border: none !important;
-      border-radius: 0 !important;
-      box-shadow: none !important;
-      padding: 2px 0 !important;
-    }
-
-    body.plain-ats-mode .header-card {
-      border-top: none !important;
-      border-bottom: 2px solid #000000 !important;
-      padding-bottom: 8px !important;
-    }
-
-    body.plain-ats-mode .header-top {
-      gap: 2px;
-      margin-bottom: 6px;
-    }
-
-    body.plain-ats-mode h1 {
-      font-size: 21px;
-    }
-
-    body.plain-ats-mode .job-title {
-      font-size: 13.5px;
-    }
-
-    body.plain-ats-mode a,
-    body.plain-ats-mode h1,
-    body.plain-ats-mode .job-title,
-    body.plain-ats-mode .section-title,
-    body.plain-ats-mode .sub-box h3,
-    body.plain-ats-mode .skill-group h3,
-    body.plain-ats-mode .role-title,
-    body.plain-ats-mode .project-title,
-    body.plain-ats-mode .cert-accent-title,
-    body.plain-ats-mode .edu-cat,
-    body.plain-ats-mode .edu-title,
-    body.plain-ats-mode .lang-item strong {
-      color: #000000 !important;
-    }
-
-    body.plain-ats-mode .section-title {
-      border-bottom: 1.5px solid #000000 !important;
-      padding-bottom: 2px;
-      margin-top: 3px;
-      margin-bottom: 6px;
-      font-size: 14px;
-    }
-
-    body.plain-ats-mode .icon {
-      display: none !important;
-    }
-
-    body.plain-ats-mode .grid-3 {
-      grid-template-columns: 1fr !important;
-      gap: 4px !important;
-      margin-bottom: 2px;
-    }
-
-    body.plain-ats-mode .skills-grid,
-    body.plain-ats-mode .edu-grid {
-      grid-template-columns: repeat(2, 1fr) !important;
-      gap: 8px 20px !important;
-      margin-bottom: 4px;
-    }
-
-    body.plain-ats-mode .sub-box h3 {
-      display: inline;
-      font-size: 12.5px;
-      font-weight: 700;
-      margin-bottom: 0;
-    }
-
-    body.plain-ats-mode .sub-box h3::before {
-      content: "• ";
-    }
-
-    body.plain-ats-mode .sub-box h3::after {
-      content: ": ";
-    }
-
-    body.plain-ats-mode .sub-box p {
-      display: inline;
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: #000000;
-    }
-
-    body.plain-ats-mode .skill-group h3 {
-      font-size: 13px;
-      margin-bottom: 3px;
-      border-bottom: 1px solid #D0D0D0;
-      padding-bottom: 2px;
-    }
-
-    body.plain-ats-mode .meta-row {
-      border-bottom: none;
-      margin-bottom: 6px;
-      padding-bottom: 0;
-      gap: 4px 10px;
-      color: #000000;
-      font-size: 12.5px;
-    }
-
-    body.plain-ats-mode .meta-item:not(:last-child)::after {
-      content: "|";
-      color: #777777;
-      margin-right: 10px;
-    }
-
-    body.plain-ats-mode .links-block {
-      border-top: 1px solid #D0D0D0;
-      padding-top: 5px;
-      margin-top: 4px;
-    }
-
-    body.plain-ats-mode .links-row {
-      direction: ltr;
-      flex-direction: row;
-      flex-wrap: wrap;
-      justify-content: flex-start;
-      align-items: baseline;
-      gap: 3px 12px;
-    }
-
-    body.plain-ats-mode .link-btn {
-      display: inline-block;
-      background: transparent !important;
-      border: none !important;
-      padding: 0 !important;
-      gap: 0 !important;
-      direction: ltr;
-      color: #000000 !important;
-      font-size: 11px;
-      font-weight: 600;
-      line-height: 1.45;
-      max-width: 100%;
-      overflow-wrap: anywhere;
-    }
-
-    body.plain-ats-mode .plain-url-text {
-      display: inline;
-      font-weight: 400;
-      direction: ltr;
-      unicode-bidi: embed;
-    }
-
-    body.plain-ats-mode .role-header {
-      margin-bottom: 6px;
-    }
-
-    body.plain-ats-mode .role-title {
-      font-size: 13.5px;
-    }
-
-    body.plain-ats-mode .project-list {
-      gap: 8px;
-    }
-
-    body.plain-ats-mode .project-head {
-      margin-bottom: 2px;
-      gap: 6px;
-    }
-
-    body.plain-ats-mode .project-title {
-      font-size: 13px;
-    }
-
-    body.plain-ats-mode .cert-accent-list {
-      gap: 5px;
-    }
-
-    body.plain-ats-mode .cert-accent-head {
-      justify-content: space-between;
-      align-items: baseline;
-    }
-
-    body.plain-ats-mode .cert-accent-title {
-      font-size: 12.5px;
-    }
-
-    body.plain-ats-mode .project-item,
-    body.plain-ats-mode .cert-accent-item {
-      border-right: none !important;
-      padding-right: 0 !important;
-    }
-
-    body.plain-ats-mode .bullet-list {
-      gap: 2px;
-      margin-top: 2px;
-    }
-
-    body.plain-ats-mode .bullet-list li {
-      font-size: 12.5px;
-      line-height: 1.48;
-      padding-right: 12px;
-      color: #000000;
-    }
-
-    body.plain-ats-mode .bullet-list li::before {
-      color: #000000;
-    }
-
-    body.plain-ats-mode .role-date,
-    body.plain-ats-mode .project-badge,
-    body.plain-ats-mode .tag,
-    body.plain-ats-mode .cert-accent-meta,
-    body.plain-ats-mode .edu-year {
-      background: transparent !important;
-      border: none !important;
-      color: #000000 !important;
-      padding: 0 !important;
-      font-weight: 600;
-    }
-
-    body.plain-ats-mode .role-date {
-      font-size: 12.5px;
-      font-weight: 700;
-    }
-
-    body.plain-ats-mode .project-badge {
-      font-size: 11.5px;
-      color: #333333 !important;
-    }
-
-    body.plain-ats-mode .project-badge::before {
-      content: "(";
-    }
-
-    body.plain-ats-mode .project-badge::after {
-      content: ")";
-    }
-
-    body.plain-ats-mode .cert-accent-meta,
-    body.plain-ats-mode .edu-year {
-      font-size: 12px;
-      color: #333333 !important;
-    }
-
-    body.plain-ats-mode .tags-wrap {
-      direction: rtl;
-      justify-content: flex-start;
-      align-items: baseline;
-      gap: 2px 8px;
-      margin-top: 4px;
-    }
-
-    body.plain-ats-mode .project-item .tags-wrap::before {
-      content: "التقنيات:";
-      font-size: 12px;
-      font-weight: 700;
-      color: #000000;
-      margin-left: 2px;
-    }
-
-    body.plain-ats-mode .tag {
-      font-size: 12px;
-      font-weight: 500;
-      direction: ltr;
-      unicode-bidi: isolate;
-    }
-
-    body.plain-ats-mode .tag:not(:last-child) {
-      border-left: 1px solid #888888 !important;
-      padding-left: 8px !important;
-    }
-
-    body.plain-ats-mode .cert-accent-sub,
-    body.plain-ats-mode .edu-sub,
-    body.plain-ats-mode .lang-bar {
-      color: #000000 !important;
-    }
-
-    body.plain-ats-mode .cert-accent-sub {
-      font-size: 12.5px;
-      line-height: 1.45;
-      margin-top: 1px;
-      unicode-bidi: plaintext;
-      text-align: right;
-    }
-
-    body.plain-ats-mode .edu-box-top {
-      margin-bottom: 2px;
-    }
-
-    body.plain-ats-mode .edu-cat {
-      font-size: 12.5px;
-    }
-
-    body.plain-ats-mode .edu-title {
-      font-size: 12.5px;
-      margin-bottom: 1px;
-    }
-
-    body.plain-ats-mode .edu-sub {
-      font-size: 12px;
-      line-height: 1.45;
-    }
-
-    body.plain-ats-mode .lang-bar {
-      gap: 6px 14px;
-      font-size: 12.5px;
-      margin-top: 2px;
-    }
-
-    body.plain-ats-mode .lang-sep {
-      color: #555555 !important;
-    }
-
-    body.plain-ats-mode .section-more-note {
-      border-top: none !important;
-      padding-top: 2px;
-      margin-top: 4px;
-      color: #000000 !important;
-      font-size: 12px;
-    }
-
-    body.plain-ats-mode .section-more-link {
-      display: inline;
-      color: #000000 !important;
-    }
-
-    @media (max-width: 600px) {
-      body.plain-ats-mode .skills-grid,
-      body.plain-ats-mode .edu-grid {
-        grid-template-columns: 1fr !important;
-      }
-      body.plain-ats-mode .meta-item:not(:last-child)::after {
-        display: none;
-      }
-    }
-
-    /* إعدادات الطباعة لـ PDF */
-    @media print {
-      @page {
-        size: A4;
-        margin: 10mm 13mm;
-      }
-
-      .no-print {
-        display: none !important;
-      }
-
-      body {
-        background: #FFFFFF !important;
-        padding: 0 !important;
-      }
-
-      body.plain-ats-mode .cv-container {
-        max-width: 100%;
-      }
-
-      body.plain-ats-mode .skills-grid,
-      body.plain-ats-mode .edu-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-      }
-
-      .section-title, .role-header {
-        break-after: avoid;
-      }
-
-      .header-card, .sub-box, .skill-group, .project-item, .cert-accent-item, .edu-box, .lang-bar {
-        break-inside: avoid;
-      }
-
-      body:not(.plain-ats-mode) .card {
-        box-shadow: none !important;
-        border: 1px solid #D8CBB8;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/motion.css" />
+  <link rel="stylesheet" href="assets/css/ats-print.css" />
 </head>
 <body>
+  <div class="scroll-progress no-print" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- شريط الأدوات (يختفي تلقائياً عند الطباعة) -->
   <div class="toolbar no-print">
@@ -966,22 +33,24 @@
       <span>خيارات العرض والاستخراج:</span>
     </div>
     <div class="toolbar-actions">
-      <button type="button" class="btn btn-primary" onclick="printPlainATS()">
-        <svg class="icon" style="stroke:#FFFDF9" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-        طباعة نسخة قياسية (بدون تصميم)
-      </button>
-      <button type="button" class="btn btn-outline" onclick="togglePlainMode()" id="toggleBtn">
+      <a class="btn btn-primary" href="assets/pdf/Suhaib_Eltayeb_CV_Designed.pdf" download="Suhaib_Eltayeb_CV_Designed.pdf">
+        تحميل PDF (بالتصميم)
+      </a>
+      <a class="btn btn-outline" href="assets/pdf/Suhaib_Eltayeb_CV_ATS.pdf" download="Suhaib_Eltayeb_CV_ATS.pdf">
+        تحميل PDF (نسخة قياسية ATS)
+      </a>
+      <button type="button" class="btn" onclick="togglePlainMode()" id="toggleBtn">
         معاينة النسخة القياسية
       </button>
-      <button type="button" class="btn" onclick="printStyled()">
-        طباعة بالتصميم الرسمي
+      <button type="button" class="btn" onclick="printPlainATS()">
+        طباعة نسخة قياسية
       </button>
     </div>
   </div>
 
   <main class="cv-container">
 
-    <!-- 1. الترويسة -->
+    <!-- 1. الترويسة (روابط-1) -->
     <header class="card header-card">
       <div class="header-top">
         <h1>صهيب الطيب الفاضل عيسى</h1>
@@ -1006,30 +75,55 @@
       </div>
 
       <div class="links-block">
-        <div class="links-row" dir="ltr">
-          <a class="link-btn" href="https://www.linkedin.com/in/suhaib0edu" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            <span>LinkedIn</span><span class="plain-url-text">: linkedin.com/in/suhaib0edu</span>
+        <div class="links-p1-grid" dir="ltr">
+          <a class="links-p1-card" href="https://www.linkedin.com/in/suhaib0edu" target="_blank" rel="noopener">
+            <span class="links-p1-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </span>
+            <span class="links-p1-text">
+              <span class="links-p1-name">LinkedIn</span><span class="plain-url-text">: linkedin.com/in/suhaib0edu</span>
+              <span class="links-p1-handle">in/suhaib0edu</span>
+            </span>
           </a>
 
-          <a class="link-btn" href="https://github.com/suhaib0edu" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            <span>GitHub</span><span class="plain-url-text">: github.com/suhaib0edu</span>
+          <a class="links-p1-card" href="https://github.com/suhaib0edu" target="_blank" rel="noopener">
+            <span class="links-p1-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </span>
+            <span class="links-p1-text">
+              <span class="links-p1-name">GitHub</span><span class="plain-url-text">: github.com/suhaib0edu</span>
+              <span class="links-p1-handle">github.com/suhaib0edu</span>
+            </span>
           </a>
 
-          <a class="link-btn" href="https://g.dev/suhaib0edu" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            <span>Google Developer Profile</span><span class="plain-url-text">: g.dev/suhaib0edu</span>
+          <a class="links-p1-card" href="https://g.dev/suhaib0edu" target="_blank" rel="noopener">
+            <span class="links-p1-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span class="links-p1-text">
+              <span class="links-p1-name">Google Developer</span><span class="plain-url-text">: g.dev/suhaib0edu</span>
+              <span class="links-p1-handle">g.dev/suhaib0edu</span>
+            </span>
           </a>
 
-          <a class="link-btn" href="https://www.skills.google/public_profiles/016ecf28-e362-4e7c-a047-bb8149aaf4f4" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
-            <span>Google Cloud Skills</span><span class="plain-url-text">: skills.google/public_profiles/016ecf28-e362-4e7c-a047-bb8149aaf4f4</span>
+          <a class="links-p1-card" href="https://www.skills.google/public_profiles/016ecf28-e362-4e7c-a047-bb8149aaf4f4" target="_blank" rel="noopener">
+            <span class="links-p1-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </span>
+            <span class="links-p1-text">
+              <span class="links-p1-name">Google Cloud Skills</span><span class="plain-url-text">: skills.google/public_profiles/016ecf28-e362-4e7c-a047-bb8149aaf4f4</span>
+              <span class="links-p1-handle">Public Profile &amp; Badges</span>
+            </span>
           </a>
 
-          <a class="link-btn" href="https://play.google.com/store/apps/details?id=com.bySuhaibo.orgfy&amp;hl=ar" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <span>Google Play (Orgfy)</span><span class="plain-url-text">: play.google.com/store/apps/details?id=com.bySuhaibo.orgfy</span>
+          <a class="links-p1-card" href="https://play.google.com/store/apps/details?id=com.bySuhaibo.orgfy&amp;hl=ar" target="_blank" rel="noopener">
+            <span class="links-p1-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </span>
+            <span class="links-p1-text">
+              <span class="links-p1-name">Google Play</span><span class="plain-url-text">: play.google.com/store/apps/details?id=com.bySuhaibo.orgfy</span>
+              <span class="links-p1-handle">Orgfy App</span>
+            </span>
           </a>
         </div>
       </div>
@@ -1090,7 +184,7 @@
       </div>
     </section>
 
-    <!-- 5. الخبرة العملية والمشاريع التقنية -->
+    <!-- 5. الخبرة العملية والمشاريع التقنية المختارة (مشاريع-1) -->
     <section class="card">
       <h2 class="section-title">
         <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
@@ -1102,12 +196,15 @@
         <span class="role-date">2020 – حتى الآن</span>
       </div>
 
-      <div class="project-list">
-
-        <article class="project-item">
-          <div class="project-head">
-            <a class="project-title" href="https://github.com/suhaib0edu/rmp" target="_blank" rel="noopener">1. نظام RMP – إدارة المبيعات ونقاط البيع (POS – Offline-First)</a>
-            <span class="project-badge">مفتوح المصدر</span>
+      <div class="exp-p1-timeline">
+        <article class="exp-p1-item">
+          <span class="exp-p1-dot">1</span>
+          <div class="exp-p1-head">
+            <a class="exp-p1-title" href="https://github.com/suhaib0edu/rmp" target="_blank" rel="noopener">نظام RMP – إدارة المبيعات ونقاط البيع (POS – Offline-First)</a>
+            <div class="exp-p1-actions">
+              <span class="project-badge">مفتوح المصدر</span>
+              <a class="exp-link-chip" href="https://github.com/suhaib0edu/rmp" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
           </div>
           <ul class="bullet-list">
             <li>تصميم وبناء نظام متكامل لإدارة المبيعات والطلبات والفواتير صُمم لبيئة عمل تجارية لضمان استمرارية التشغيل حتى عند انقطاع الإنترنت.</li>
@@ -1122,14 +219,19 @@
           </div>
         </article>
 
-        <article class="project-item">
-          <div class="project-head">
-            <a class="project-title" href="https://play.google.com/store/apps/details?id=com.bySuhaibo.orgfy&amp;hl=ar" target="_blank" rel="noopener">2. تطبيق Orgfy – مساعد إنتاجي ذكي</a>
-            <span class="project-badge">منشور على Google Play</span>
+        <article class="exp-p1-item">
+          <span class="exp-p1-dot">2</span>
+          <div class="exp-p1-head">
+            <a class="exp-p1-title" href="https://play.google.com/store/apps/details?id=com.bySuhaibo.orgfy&amp;hl=ar" target="_blank" rel="noopener">تطبيق Orgfy (مُنظّم) – نظام دراسي ذكي بالذكاء الاصطناعي</a>
+            <div class="exp-p1-actions">
+              <span class="project-badge">تطبيق منشور</span>
+              <a class="exp-link-chip" href="https://play.google.com/store/apps/details?id=com.bySuhaibo.orgfy&amp;hl=ar" target="_blank" rel="noopener">Google Play ↗</a>
+            </div>
           </div>
           <ul class="bullet-list">
-            <li>إدارة دورة تطوير التطبيق كاملةً من التصميم المعماري إلى النشر الفعلي على المتجر باستخدام Flutter وClean Architecture وFirebase وObjectBox.</li>
-            <li>دمج واجهات الذكاء الاصطناعي (Gemini API – Function Calling) لتنفيذ الأوامر الذكية والتحكم في قواعد البيانات المحلية وتنظيم المهام.</li>
+            <li>قيادة دورة تطوير التطبيق كاملةً من التصميم المعماري إلى النشر على متجر Google Play باستخدام Flutter وClean Architecture، مع دمج إدارة المواد والمهام الدراسية والتخزين المحلي السريع (ObjectBox) والمزامنة عبر Firebase.</li>
+            <li>تطوير ميزات تعليمية مدعومة بالذكاء الاصطناعي تشمل: مولّد البودكاست الدراسي لتحويل الدروس المكتوبة إلى حوار صوتي تفاعلي بين شخصيتين، والاختبارات الذكية الفورية التي تقيس الاستيعاب وتحدد مواضع الخطأ تلقائياً لتوجيه المراجعة.</li>
+            <li>دمج قدرات Google AI / Gemini API (بما في ذلك Function Calling) مع دعم نمط BYOK (تفعيل الميزات المتقدمة عبر مفتاح API الخاص بالمستخدم) لضبط تكاليف التشغيل ومنح مرونة أعلى في الاستخدام.</li>
           </ul>
           <div class="tags-wrap">
             <span class="tag">Flutter</span>
@@ -1137,13 +239,18 @@
             <span class="tag">Gemini API</span>
             <span class="tag">Firebase</span>
             <span class="tag">ObjectBox</span>
+            <span class="tag">BYOK / AI Workflows</span>
           </div>
         </article>
 
-        <article class="project-item">
-          <div class="project-head">
-            <a class="project-title" href="https://github.com/suhaib0edu/gemini_bridge" target="_blank" rel="noopener">3. مشروع AI Workspace Bridge وحزمة gemini_bridge</a>
-            <span class="project-badge">أتمتة وهندسة أنظمة</span>
+        <article class="exp-p1-item">
+          <span class="exp-p1-dot">3</span>
+          <div class="exp-p1-head">
+            <a class="exp-p1-title" href="https://github.com/suhaib0edu/gemini_bridge" target="_blank" rel="noopener">مشروع AI Workspace Bridge وحزمة gemini_bridge</a>
+            <div class="exp-p1-actions">
+              <span class="project-badge">أتمتة وهندسة أنظمة</span>
+              <a class="exp-link-chip" href="https://github.com/suhaib0edu/gemini_bridge" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
           </div>
           <ul class="bullet-list">
             <li>تطوير إضافة متصفح وجسر محلي (Node.js / TypeScript) بأسلوب البرمجة الكائنية وحقن الاعتماديات، مع بوابات حوكمة، وعزل أمني للمسارات (WorkspaceGuard)، ودعم بروتوكول MCP لتشغيل أوامر الملفات والطرفية بأمان.</li>
@@ -1158,16 +265,16 @@
           </div>
         </article>
 
-        <article class="project-item">
-          <div class="project-head">
-            <span class="project-title">4. البنية التحتية، أنظمة Linux، وعتاد الحواسيب</span>
+        <article class="exp-p1-item">
+          <span class="exp-p1-dot">4</span>
+          <div class="exp-p1-head">
+            <span class="exp-p1-title">البنية التحتية، أنظمة Linux، وعتاد الحواسيب</span>
             <span class="project-badge">خبرة عملية متراكمة</span>
           </div>
           <ul class="bullet-list">
             <li>خبرة عملية في فك وتركيب وترقية مكونات الحواسيب الشخصية وتشخيص أعطال العتاد والأنظمة، وإدارة بيئات العمل المزدوجة (Linux وWindows)، وتشغيل الخوادم الافتراضية على السحابة.</li>
           </ul>
         </article>
-
       </div>
 
       <div class="section-more-note">
@@ -1179,40 +286,64 @@
       </div>
     </section>
 
-    <!-- 6. الشهادات المعتمدة -->
+    <!-- 6. الشهادات المعتمدة (شهادات-1 المحسّنة) -->
     <section class="card">
       <h2 class="section-title">
         <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
         الشهادات المعتمدة (Google Cloud Skills Boost)
       </h2>
-      <div class="cert-accent-list">
-        <div class="cert-accent-item">
-          <div class="cert-accent-head">
-            <span class="cert-accent-title">الشبكات والأمن السحابي</span>
-            <span class="cert-accent-meta">Google Cloud · 2022</span>
+
+      <div class="cert-p1-grid">
+        <div class="cert-p1-card">
+          <div class="cert-p1-head">
+            <div class="cert-p1-title-wrap">
+              <span class="cert-p1-badge-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span class="cert-p1-title">الشبكات والأمن السحابي</span>
+            </div>
+            <span class="cert-p1-year">Google Cloud · 2022</span>
           </div>
-          <div class="cert-accent-sub">Build a Secure Google Cloud Network &amp; Develop Your Google Cloud Network</div>
+          <div class="cert-p1-courses">Build a Secure Google Cloud Network &amp; Develop Your Google Cloud Network</div>
         </div>
-        <div class="cert-accent-item">
-          <div class="cert-accent-head">
-            <span class="cert-accent-title">البنية التحتية وموازنة الأحمال</span>
-            <span class="cert-accent-meta">Google Cloud · 2022</span>
+
+        <div class="cert-p1-card">
+          <div class="cert-p1-head">
+            <div class="cert-p1-title-wrap">
+              <span class="cert-p1-badge-icon">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>
+              </span>
+              <span class="cert-p1-title">البنية التحتية وموازنة الأحمال</span>
+            </div>
+            <span class="cert-p1-year">Google Cloud · 2022</span>
           </div>
-          <div class="cert-accent-sub">Implementing Cloud Load Balancing for Compute Engine &amp; Set Up an App Dev Environment</div>
+          <div class="cert-p1-courses">Implementing Cloud Load Balancing for Compute Engine &amp; Set Up an App Dev Environment</div>
         </div>
-        <div class="cert-accent-item">
-          <div class="cert-accent-head">
-            <span class="cert-accent-title">التطبيقات السحابية والخوادم</span>
-            <span class="cert-accent-meta">Google Cloud · 2022</span>
+
+        <div class="cert-p1-card">
+          <div class="cert-p1-head">
+            <div class="cert-p1-title-wrap">
+              <span class="cert-p1-badge-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </span>
+              <span class="cert-p1-title">التطبيقات السحابية والخوادم</span>
+            </div>
+            <span class="cert-p1-year">Google Cloud · 2022</span>
           </div>
-          <div class="cert-accent-sub">Develop Serverless Apps with Firebase &amp; Build Apps &amp; Websites with Firebase</div>
+          <div class="cert-p1-courses">Develop Serverless Apps with Firebase &amp; Build Apps &amp; Websites with Firebase</div>
         </div>
-        <div class="cert-accent-item">
-          <div class="cert-accent-head">
-            <span class="cert-accent-title">تطوير التطبيقات</span>
-            <span class="cert-accent-meta">Google Cloud · 2022</span>
+
+        <div class="cert-p1-card">
+          <div class="cert-p1-head">
+            <div class="cert-p1-title-wrap">
+              <span class="cert-p1-badge-icon">
+                <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span class="cert-p1-title">تطوير التطبيقات</span>
+            </div>
+            <span class="cert-p1-year">Google Cloud · 2022</span>
           </div>
-          <div class="cert-accent-sub">Flutter Development، Flutter Essentials، وDart Essentials</div>
+          <div class="cert-p1-courses">Flutter Development, Flutter Essentials, &amp; Dart Essentials</div>
         </div>
       </div>
 
@@ -1224,7 +355,38 @@
       </div>
     </section>
 
-    <!-- 7. المهارات التقنية -->
+    <!-- 7. التعليم واللغات -->
+    <section class="card">
+      <h2 class="section-title">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        التعليم واللغات
+      </h2>
+      <div class="edu-grid">
+        <div class="edu-box">
+          <div class="edu-box-top">
+            <span class="edu-cat">التعليم الأكاديمي</span>
+            <span class="edu-year">2020</span>
+          </div>
+          <div class="edu-title">بكالوريوس في الهندسة المعمارية (بمرتبة الشرف)</div>
+          <div class="edu-sub">جامعة العلوم والدراسة التطبيقية، الخرطوم</div>
+        </div>
+        <div class="edu-box">
+          <div class="edu-box-top">
+            <span class="edu-cat">التخصص التقني التطبيقي</span>
+            <span class="edu-year">2020 – حتى الآن</span>
+          </div>
+          <div class="edu-title">هندسة البرمجيات والنظم (تعلم ذاتي ومشاريع إنتاجية)</div>
+          <div class="edu-sub">هياكل البيانات، معمارية الأنظمة، وبناء الحلول السحابية، وتطوير تطبيقات الويب والجوال</div>
+        </div>
+      </div>
+      <div class="lang-bar">
+        <div class="lang-item"><strong>اللغة العربية:</strong> اللغة الأم</div>
+        <span class="lang-sep">|</span>
+        <div class="lang-item"><strong>اللغة الإنجليزية:</strong> مستوى عملي وتقني</div>
+      </div>
+    </section>
+
+    <!-- 8. المهارات التقنية (في الأسفل) -->
     <section class="card">
       <h2 class="section-title">
         <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
@@ -1284,82 +446,9 @@
       </div>
     </section>
 
-    <!-- 8. التعليم واللغات -->
-    <section class="card">
-      <h2 class="section-title">
-        <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        التعليم واللغات
-      </h2>
-      <div class="edu-grid">
-        <div class="edu-box">
-          <div class="edu-box-top">
-            <span class="edu-cat">التعليم الأكاديمي</span>
-            <span class="edu-year">2020</span>
-          </div>
-          <div class="edu-title">بكالوريوس في الهندسة المعمارية (بمرتبة الشرف)</div>
-          <div class="edu-sub">جامعة العلوم والدراسة التطبيقية، الخرطوم</div>
-        </div>
-        <div class="edu-box">
-          <div class="edu-box-top">
-            <span class="edu-cat">التخصص التقني التطبيقي</span>
-            <span class="edu-year">2020 – حتى الآن</span>
-          </div>
-          <div class="edu-title">هندسة البرمجيات والنظم (تعلم ذاتي ومشاريع إنتاجية)</div>
-          <div class="edu-sub">هياكل البيانات، معمارية الأنظمة، وبناء الحلول السحابية، وتطوير تطبيقات الويب والجوال</div>
-        </div>
-      </div>
-      <div class="lang-bar">
-        <div class="lang-item"><strong>اللغة العربية:</strong> اللغة الأم</div>
-        <span class="lang-sep">|</span>
-        <div class="lang-item"><strong>اللغة الإنجليزية:</strong> مستوى عملي وتقني</div>
-      </div>
-    </section>
-
   </main>
 
-  <script>
-    const toggleBtn = document.getElementById('toggleBtn');
-    let tempPlainForPrint = false;
-
-    function updateToggleText() {
-      const isPlain = document.body.classList.contains('plain-ats-mode');
-      toggleBtn.textContent = isPlain ? 'العودة للتصميم الرسمي' : 'معاينة النسخة القياسية';
-    }
-
-    function togglePlainMode() {
-      document.body.classList.toggle('plain-ats-mode');
-      updateToggleText();
-    }
-
-    function printPlainATS() {
-      if (!document.body.classList.contains('plain-ats-mode')) {
-        document.body.classList.add('plain-ats-mode');
-        tempPlainForPrint = true;
-        updateToggleText();
-      }
-      setTimeout(() => {
-        window.print();
-      }, 100);
-    }
-
-    function printStyled() {
-      if (document.body.classList.contains('plain-ats-mode')) {
-        document.body.classList.remove('plain-ats-mode');
-        updateToggleText();
-      }
-      tempPlainForPrint = false;
-      setTimeout(() => {
-        window.print();
-      }, 100);
-    }
-
-    window.addEventListener('afterprint', () => {
-      if (tempPlainForPrint) {
-        document.body.classList.remove('plain-ats-mode');
-        tempPlainForPrint = false;
-        updateToggleText();
-      }
-    });
-  </script>
+  <script src="assets/js/print-mode.js"></script>
+  <script src="assets/js/motion.js"></script>
 </body>
 </html>
